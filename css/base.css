@@ -27,7 +27,7 @@ body.unified:after{background-image:url('../img/grain.png');background-size:240p
 .t-descr_xxxl{font-size:30px;line-height:1.45;letter-spacing:.45px}
 .t-margin_auto{margin-left:auto;margin-right:auto}
 .t-rec_pt_45{padding-top:45px}.t-rec_pb_75{padding-bottom:75px}
-.t471__descr{margin-bottom:80px}
+.t471__descr{margin-bottom:24px}
 .t471 .t-sociallinks__item{display:inline-block;margin:4px 5px 0}
 .t471 .t-sociallinks__item a{display:inline-block}
 @media screen and (max-width:1200px){.t-descr_xxxl{font-size:26px}}
