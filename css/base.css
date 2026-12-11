@@ -61,6 +61,9 @@ body.unified:after{background-image:url('../img/grain.png');background-size:240p
 .t-rec.tb .t396__artboard{width:var(--mw,100%)!important;-webkit-transform:scale(var(--sm,1));transform:scale(var(--sm,1));-webkit-transform-origin:0 0;transform-origin:0 0}
 }
 .sl-count{position:absolute;right:12px;bottom:12px;z-index:2;padding:3px 8px;border-radius:10px;background:rgba(0,0,0,.35);color:#fff;font-family:'Source Code Pro',Arial,sans-serif;font-size:11px;line-height:1.2;letter-spacing:.04em;pointer-events:none}
+/* Safari: percentage heights inside display:table elements don't resolve, so videos spilled out of their frames at native size */
+.t396 .tn-elem[data-elem-type=video] .tn-atom{position:absolute;top:0;left:0;right:0;bottom:0;width:auto!important;height:auto!important;overflow:hidden}
+.t396 .tn-elem[data-elem-type=video] .tn-atom video{position:absolute;top:0;left:0;width:100%!important;height:100%!important}
 
 .t471{text-align:center}.t471 .t-container{max-width:1200px;margin:0 auto;padding:0 20px;box-sizing:border-box}
 .t471__descr{max-width:1000px}
